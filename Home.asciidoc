@@ -1,0 +1,12 @@
+= Curso Project Management Wiki
+Aitor Corchero <aitor.corchero@eurecat.org>
+:version: 1.0
+:toc: left
+
+This wiki is focused on storing the sprint planning meeting, daily scrum meeting and sprint review. 
+
+== Sprints
+
+* link:sprint_1version[Sprint named "1st version"]
+
+== Ideas
