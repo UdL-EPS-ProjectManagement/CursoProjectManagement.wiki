@@ -16,8 +16,9 @@
 . Sprint Status (5 min)
 . Conclusion (5 min)
 
-=== Actions
-- Action 1: Issue #3 needs to be redefined. 
-- Actions 2: 
+=== Situation & Actions
+* Action 1: Issue #3 needs to be redefined. 
+* Situation 1: As the sprint is delayed, we need to adjust it to the current dates.
+** Corrective Action 1:  Make faster features firstly and in parallel perform more heavy ones.
 
 == Sprint Review
