@@ -10,3 +10,5 @@ This wiki is focused on storing the sprint planning meeting, daily scrum meeting
 * link:sprint_1version[Sprint named "1st version"]
 
 == Ideas
+
+* link: workshopIdea [Workshop Exercise Idea]
