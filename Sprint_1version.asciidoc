@@ -1,6 +1,23 @@
 = Sprint: 1 version
 :toc:
 
-== Sprint Planning
+== Sprint Planning Meeting
 
-== Sprint 
+=== Agenda
+
+. Introduction (5-10min)
+. Selection of main user stories (7h max)
+. Conclusion (10 min)
+
+== Daily Scrum Meeting (2017-09-01)
+
+=== Agenda
+. Introduction (5 min)
+. Sprint Status (5 min)
+. Conclusion (5 min)
+
+=== Actions
+- Action 1: Issue #3 needs to be redefined. 
+- Actions 2: 
+
+== Sprint Review
