@@ -22,3 +22,6 @@
 ** Corrective Action 1:  Make faster features firstly and in parallel perform more heavy ones.
 
 == Sprint Review
+
+* Documentation OK. 
+* Colors do not fit well, maybe UdL color palette could be defined. 
